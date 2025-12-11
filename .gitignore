@@ -1,0 +1,26 @@
+#-*- mode: gitignore -*-
+
+# Python
+*.py[cod]
+*_build/
+__pycache__/
+*.so
+*.egg
+*.egg-info
+dist/
+build/
+*.spec
+*.zip
+*.tar.gz
+
+# venv
+.venv/
+venv/
+venv_mp/
+
+# Databases
+*.db
+*.sqlite3
+
+# uploads
+uploads/
